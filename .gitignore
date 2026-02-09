@@ -1,0 +1,13 @@
+# Backend (Spring Boot)
+target/
+.mvn/
+.idea/
+*.log
+
+# Frontend (React)
+node_modules/
+dist/
+.env
+
+# OS
+.DS_Store

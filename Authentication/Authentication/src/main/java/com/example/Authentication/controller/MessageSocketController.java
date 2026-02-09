@@ -18,10 +18,9 @@ public class MessageSocketController {
     @SendTo("/topic/messages")
     public Message sendMessage(Message message) {
 
-        // DB me save (tumhara existing service)
+
         Message saved = messageService.sendMessage(message);
 
-        // saved message (with id + createdAt) broadcast
         return saved;
     }
 }

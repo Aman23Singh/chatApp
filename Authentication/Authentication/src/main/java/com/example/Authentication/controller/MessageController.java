@@ -10,7 +10,7 @@ import java.util.List;
 import java.util.Map;
 
 @RestController
-@RequestMapping("/api/auth/messages")   // base path add karo
+@RequestMapping("/api/auth/messages")
 @CrossOrigin(origins = "http://localhost:5173")
 public class MessageController {
 

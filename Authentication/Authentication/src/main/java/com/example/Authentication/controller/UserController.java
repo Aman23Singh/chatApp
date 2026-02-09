@@ -12,7 +12,7 @@ import java.util.List;
 import java.util.Map;
 
 @RestController
-@RequestMapping("/api/auth")   // base path add karo
+@RequestMapping("/api/auth")
 @CrossOrigin(origins = "http://localhost:5173")
 public class UserController {
 
@@ -36,7 +36,6 @@ public class UserController {
     }
 
 
-    // ✅ LOGIN
     @PostMapping("/login")
     public ResponseEntity<?> login(@RequestBody User user) {
 
@@ -52,8 +51,6 @@ public class UserController {
         ));
     }
 
-
-    // ✅ get all user
     @GetMapping("/users")
     public ResponseEntity<?> allUser() {
         List<User> allUser = userService.allUser();
@@ -61,7 +58,6 @@ public class UserController {
     }
 
 
-    // ✅ get User by Email(id)
     @GetMapping("/users/{email}")
     public ResponseEntity<User> userById(@PathVariable String email) {
 
